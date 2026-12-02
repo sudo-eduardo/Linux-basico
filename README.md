@@ -3,7 +3,7 @@
 Guía integrada sobre el sistema operativo **GNU/Linux**, estructurada para ofrecer una visión amplia que abarca desde sus fundamentos teóricos y arquitectónicos hasta el dominio práctico de la línea de comandos.
 Este índice reúne módulos complementarios diseñados para estructurar tu aprendizaje y servir como material de consulta continua:
 
-![fotoLinux](img/Tux.txt)
+![fotoLinux](img/Tux.jpg)
 
 ## Indice
 
