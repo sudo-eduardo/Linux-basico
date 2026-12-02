@@ -1,6 +1,6 @@
 # Linux-basico
 
-##Indice
+## Indice
 
-1.Introduccion a linux
-2.Resumen comandos basicos Linux
+1. Introduccion a linux
+2. Resumen comandos basicos Linux
