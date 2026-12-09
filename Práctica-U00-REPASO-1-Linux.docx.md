@@ -13,9 +13,13 @@
 3.- Debe existir al menos tres particiones: /, /home y Swap o intercambio 4.- Instala el servidor ssh. ¿Sabes para qué se utiliza?
 
 Para que pueda conectarme de forma remota a este  
+
 6.- ¿Cuántos usuarios se crean en la instalación? ¿Cuáles?  
+
 2, el root y usuario  
+
 7.- Cambia el nombre del host por **TuNombre.**  
+
 Opción 1: \# nano /etc/hostname
 
 Opción 2: \# hostnamectl set-hostname **TuNombre**
@@ -28,8 +32,10 @@ Opción 2: \# hostnamectl set-hostname **TuNombre**
 
 ![](img/ej3.png)
 
- 4.- Sal de la sesión actual, y entra como **heidi.**  
+4.- Sal de la sesión actual, y entra como **heidi.**  
+
 5.- En qué terminal te encuentras (tty).  
+
 ![](img/ej5.png)
 
 Fecha actual en formato Día-mes-año:
