@@ -26,75 +26,79 @@ Opción 2: \# hostnamectl set-hostname **TuNombre**
 
 3.- Averigua los usuarios que están actualmente conectados (who).
 
-![][image1]
+![](img/ej3.png)
 
  4.- Sal de la sesión actual, y entra como **heidi.**  
 5.- En qué terminal te encuentras (tty).  
-![][image2]
+![](img/ej5.png)
 
 Fecha actual en formato Día-mes-año:
 
-![][image3]
+![](img/ejFecha.png)
 
 Versión de Debian:
 
-![][image4]
+![](img/vDebian.png)
 
 Núcleo:
 
-![][image5]
+![](img/vNucleo.png)
 
 Memoria RAM libre:
 
-![][image6]
+![](img/ramLibre.png)
 
 Tipo de CPU y núcleos:
 
 Disco duro y capacidad:
 
-![][image7]
+![](img/discosDuros.png)
 
 Capacidad libre del punto de montaje de /:
 
-![][image8]
+![](img/capacidadRaiz.png)
 
 Capacidad libre del punto de montaje /home:
 
-![][image9]
+![](img/capacidadHome.png)
 
-Tamaño ocupado de los usuarios que hay /home (usuario y heidi):  
-![][image10]
+Tamaño ocupado de los usuarios que hay /home (usuario y heidi):
+
+![](img/capacidadHomes.png)
 
 Averigua:
 
 IP:
 
-![][image11]
+![](img/ip.png)
 
 Estática o dinámica: 
 
-![][image12]
+![](img/dynamic.png)
 
 Puerta de enlace: 
 
-![][image13]
+![](img/gateway.png)
 
 DNS:
 
-![][image14]
+![](img/dns.png)
 
 Ping a la puerta de enlace: 
 
-![][image15]Ping al 8.8.8.8
+![](img/pingGateway.png)
 
-![][image16]  
+Ping al 8.8.8.8
+
+![](img/ping8888.png)
+
 Ping a [google.es](http://google.es)
 
-![][image17]
+![](img/pingGoogle.png)
 
 Muestra todos los archivos, incluidos los ocultos de tu directorio de trabajo. 
 
-![][image18]
+![](img/todosLosArchivos1.png)
 
 Investiga para que sirve cada uno de ellos: .bash\_logout .bashrc .profile
 
@@ -118,28 +122,29 @@ echo "Bienvenido al servidor \$(hostname)" echo "Hoy es \$(date \+%d/%m/%Y)"
 
 Recuerda la opción b, obliga a leer de nuevo el fichero de configuración
 
-![][image19]
+![](img/resultadoEditarBash.png)
 
 4.- Añade un alias en el **.bashrc:**
 
 **Fecha,** que muestre la fecha en formato día-mes-año **Limpiar**, que limpie la pantalla y limpie el historial Comprueba que funciona.
 
-![][image20]
+![](img/crearAlias.png)
 
-![][image21]
+![](img/probarAliasLimpiar.png)
 
 5.- Cierra la sesión y vuelve a loguearte. Vuelve a visualizar los ficheros incluidos los ocultos. ¿Han aparecido alguno más? ¿Cuáles?
 
-Se han añadido bash\_history y .local  
-![][image22]
+Se han añadido bash\_history y .local
+
+![](img/todosLosArchivos2.png)
 
 6.- Visualiza el historial: **history**
 
-**![][image23]**
+![](img/nuevoHistory.png)
 
 7.- Visualiza lo que hay dentro de fichero **.bash\_history**
 
-**![][image24]**
+![](img/bashHistory.png)
 
 8.- Ejecuta el comado: **history –c**
 
