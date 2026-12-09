@@ -16,7 +16,7 @@ Para que pueda conectarme de forma remota a este
 
 6.- ¿Cuántos usuarios se crean en la instalación? ¿Cuáles?  
 
-2, el root y usuario  
+   Se crean 2, el root y el usuario  
 
 7.- Cambia el nombre del host por **TuNombre.**  
 
