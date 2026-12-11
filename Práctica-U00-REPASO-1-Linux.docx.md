@@ -158,7 +158,16 @@ Sal del terminar y vuelve a entrar. Visualiza el historial.
 
 9.- Ejecuta el comado: **history –w**
 
-Sal del terminar y vuelve a entrar. Visualiza el historial. 10.- Escribe tu prompt y coméntalo:
+Sal del terminar y vuelve a entrar. Visualiza el historial. 
+
+10.- Escribe tu prompt y coméntalo:
+
+usuario@EduardoMora:~$ -> 
+
+| usuario     | El nombre del usuario que se esta usando                                   |
+| EduardoMora | El nombre del host                                                         |
+| ~           | Indica la ruta actual, en este caso la del usuario                         |
+| $           | Dice que permisos tiene el usuario, como no es un #, son permisos normales |
 
 11.- Para cambiar el prompt, hay que cambiar una variable que se llama **PS1.** Pero no sabemos dónde está, utilizando el grep –rn, indica en que fichero y línea se encuentra esa variable.
 
