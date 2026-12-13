@@ -9,7 +9,7 @@
 | Bloque |  |
 | Unidad | Administración Básica de Linux |
 | Sesión/práctica |  |
-| Alumno/a |  |
+| Alumno/a | Eduardo Mora Gutierrez       |
 
 ---
 
