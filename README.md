@@ -7,5 +7,7 @@ Este índice reúne módulos complementarios diseñados para estructurar tu apre
 
 ## Indice
 
-1. [Introduccion a linux](1.md)
-2. [Resumen comandos basicos Linux](2.md)
+1. [Introduccion a linux](IntroduccionLinux.md)
+2. [Resumen comandos basicos Linux](ResumenComandosLinux.md)
+3. [Estudio Rocky Linux](EstudioRockylinux.md)
+
