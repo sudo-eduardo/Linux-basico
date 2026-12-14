@@ -363,10 +363,24 @@ Una vez instalado y configurado el servidor web Apache, despliega una página we
 1. Accede a [freewebsitetemplates.com](https://freewebsitetemplates.com/) y selecciona una plantilla que te guste y disponga de la opción **Download**.
 2. Descarga la plantilla en tu máquina Debian utilizando `wget`.
 3. Identifica el formato del archivo descargado y descomprímelo con la herramienta correspondiente. Si necesitas instalar algún paquete adicional, hazlo.
+
+   ![](img/9.3.png)
+
 4. Examina la estructura de directorios y archivos de la plantilla. Localiza `index.html`, las imágenes y las hojas de estilo CSS.
+
+   ![](img/9.4.png)
+
 5. Despliega la página web en el servidor Apache, manteniendo la estructura original de directorios y archivos.
+
+   ![](img/9.5.png)
+
 6. Comprueba desde el navegador del equipo anfitrión que la página se visualiza correctamente, incluidas las imágenes, los estilos CSS y los enlaces internos.
+
+   ![](img/9.6.png)
+
 7. Modifica el archivo `index.html` para personalizar algún texto y comprueba que los cambios se visualizan correctamente.
+
+   ![](img/9.7.png)
 
 ### Preparación y comprobación
 
