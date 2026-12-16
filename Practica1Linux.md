@@ -141,6 +141,8 @@ Investiga para qué sirve cada uno de estos archivos: `.bash_logout`, `.bashrc` 
 
 Comenta lo que observas al iniciar sesión.
 
+
+
 ## Configuración de Bash e historial
 
 1. Realiza una copia de `.bashrc` y llámala `.bashrc.ORIGINAL`.
