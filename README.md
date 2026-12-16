@@ -9,6 +9,6 @@ Este índice reúne módulos complementarios diseñados para estructurar tu apre
 
 1. [Introduccion a linux](IntroduccionLinux.md)
 2. [Resumen comandos basicos Linux](ResumenComandosLinux.md)
-3. [Practica Linux](Practica1:Linux.md)
-4. [Estudio Rocky Linux](Practica2:Ampliacion.md)
+3. [Practica Linux](Practica1Linux.md)
+4. [Estudio Rocky Linux](Practica2Ampliacion.md)
 
