@@ -1,24 +1,26 @@
 # 🪨 Estudio de Rocky Linux: instalación de paquetes
 
-> **Guía de referencia sobre Rocky Linux y la gestión de software**
->
-> Conceptos, repositorios, paquetes RPM y comandos DNF con ejemplos prácticos.
-
 ## 📑 Índice
 
-- [1. Rocky Linux: características y conceptos](#1-rocky-linux-características-y-conceptos)
-- [2. Gestor DNF y formato RPM](#2-gestor-dnf-y-formato-rpm)
-- [3. Repositorios y configuración](#3-repositorios-y-configuración)
-- [4. Búsqueda e información de paquetes](#4-búsqueda-e-información-de-paquetes)
-- [5. Instalación de paquetes](#5-instalación-de-paquetes)
-- [6. Actualización y eliminación de software](#6-actualización-y-eliminación-de-software)
-- [7. Consultas con RPM](#7-consultas-con-rpm)
-- [8. Grupos, módulos y paquetes adicionales](#8-grupos-módulos-y-paquetes-adicionales)
-- [9. Verificación, problemas frecuentes y buenas prácticas](#9-verificación-problemas-frecuentes-y-buenas-prácticas)
+- [1. Teoría](#1-teoría)
+  - [1.1. Rocky Linux: características y conceptos](#11-rocky-linux-características-y-conceptos-)
+  - [1.2. Gestor DNF y formato RPM](#12-gestor-dnf-y-formato-rpm-)
+  - [1.3. Repositorios y configuración](#13-repositorios-y-configuración-)
+  - [1.4. Búsqueda e información de paquetes](#14-búsqueda-e-información-de-paquetes-)
+  - [1.5. Instalación de paquetes](#15-instalación-de-paquetes-)
+  - [1.6. Actualización y eliminación de software](#16-actualización-y-eliminación-de-software-)
+  - [1.7. Consultas con RPM](#17-consultas-con-rpm-)
+  - [1.8. Grupos, módulos y paquetes adicionales](#18-grupos-módulos-y-paquetes-adicionales-)
+  - [1.9. Verificación, problemas frecuentes y buenas prácticas](#19-verificación-problemas-frecuentes-y-buenas-prácticas-)
+- [2. Práctica](#2-práctica)
+  - [2.1. Instalación del SO](#21-instalación-del-so)
+  - [2.2. Descarga y borrado de librerías](#22-descarga-y-borrado-de-librerías)
 
 ---
 
-## 1. Rocky Linux: características y conceptos 🪨
+# 1. Teoría
+
+## 1.1. Rocky Linux: características y conceptos 🪨
 
 ### ¿Qué es Rocky Linux?
 
@@ -46,7 +48,7 @@ Los formatos `.rpm` y `.deb` no son intercambiables de forma directa. Un paquete
 
 ---
 
-## 2. Gestor DNF y formato RPM 📦
+## 1.2. Gestor DNF y formato RPM 📦
 
 ### DNF: herramienta recomendada para gestionar paquetes
 
@@ -75,7 +77,7 @@ Antes de ejecutar una transacción, DNF suele mostrar:
 
 ---
 
-## 3. Repositorios y configuración 🗃️
+## 1.3. Repositorios y configuración 🗃️
 
 ### Repositorios habituales
 
@@ -101,7 +103,7 @@ Los archivos de configuración de repositorios suelen encontrarse en `/etc/yum.r
 
 ---
 
-## 4. Búsqueda e información de paquetes 🔎
+## 1.4. Búsqueda e información de paquetes 🔎
 
 Antes de instalar, es buena práctica comprobar el nombre del paquete, su descripción, la versión disponible y el repositorio que lo proporciona.
 
@@ -117,7 +119,7 @@ Los nombres de paquetes no siempre coinciden con el nombre del comando que se ej
 
 ---
 
-## 5. Instalación de paquetes 💿
+## 1.5. Instalación de paquetes 💿
 
 ### Instalar desde los repositorios configurados
 
@@ -188,7 +190,7 @@ Evita descargar un RPM de un sitio no verificado o desactivar la comprobación G
 
 ---
 
-## 6. Actualización y eliminación de software 🔄
+## 1.6. Actualización y eliminación de software 🔄
 
 | **Comando** | **Descripción general** | **Opciones / modificadores** | **Ejemplo y resultado** |
 |---|---|---|---|
@@ -212,7 +214,7 @@ No es necesario reiniciar después de cada instalación de paquete. Reinicia cua
 
 ---
 
-## 7. Consultas con RPM 🧾
+## 1.7. Consultas con RPM 🧾
 
 `rpm` es útil para consultar los paquetes instalados y los metadatos de un archivo `.rpm`.
 
@@ -229,7 +231,7 @@ La base de datos de RPM registra los paquetes instalados. No borres ni modifique
 
 ---
 
-## 8. Grupos, módulos y paquetes adicionales 🧰
+## 1.8. Grupos, módulos y paquetes adicionales 🧰
 
 ### Grupos de paquetes
 
@@ -268,7 +270,7 @@ Instala únicamente repositorios que necesites y mantén controlados sus orígen
 
 ---
 
-## 9. Verificación, problemas frecuentes y buenas prácticas ✅
+## 1.9. Verificación, problemas frecuentes y buenas prácticas ✅
 
 ### Comprobar que la instalación funcionó
 
@@ -309,6 +311,49 @@ Instalar un paquete que incluye un servicio no siempre lo inicia ni lo habilita 
 - Mantén activa la verificación GPG; no la desactives para instalar un paquete dudoso.
 - Registra los cambios de repositorio y realiza actualizaciones en momentos adecuados para el servicio.
 - En servidores, prueba cambios importantes en un entorno de pruebas y conserva una estrategia de copia de seguridad.
+
+---
+
+# 2. Práctica
+
+Esta parte muestra la aplicación práctica de la instalación de Rocky Linux y de la administración básica de paquetes en el sistema.
+
+## 2.1. Instalación del SO
+
+**Objetivo:** realizar la partición manual del disco, configurar las cuentas administrativas y de usuario, y dejar preparado Rocky Linux 10.3 para su uso.
+
+Las contraseñas utilizadas durante la instalación son:
+
+- Contraseña de `root`: `peque1234`
+- Contraseña del usuario `usuario`: `usuario`
+
+### Creación de las particiones
+
+![Particionado manual de Rocky Linux](img/Creacion%20de%20particiones.png)
+
+En esta pantalla se eligió el particionado manual con el disco `sda` de 20 GiB. Se configuraron las particiones `/home`, `/`, `swap` y `BIOS Boot`, asignando 9 GiB a `/home`, 9 GiB a `/`, 1,99 GiB a `swap` y 2 MiB a la partición `BIOS Boot`. Para la partición `/` se seleccionó el formato del sistema de archivos, se marcó la opción de reformatear y se dejó como nombre `sda2`. Después se revisó el espacio disponible y se continuó con el botón **Hecho**.
+
+### Creación de la cuenta de root
+
+![Configuración de la cuenta de root](img/Creacion%20Root.png)
+
+En el apartado **Cuenta de root** se activó la cuenta, se introdujo `peque1234` como contraseña administrativa y se confirmó en el campo **Confirmar**. La confirmación indicaba que la contraseña era válida. No se marcó el acceso SSH directo con root. La contraseña utilizada para esta cuenta es `peque1234`.
+
+### Creación del usuario
+
+![Configuración del usuario](img/Crear%20usuario.png)
+
+En la pantalla **Crear usuario** se escribió `usuario` como nombre completo y como nombre de usuario. Se añadió al usuario al grupo administrativo `wheel`, se introdujo la contraseña `usuario` y se confirmó el mismo valor. Finalmente se pulsó **Avanzado** y se continuó con el proceso de instalación mediante **Hecho**.
+
+## 2.2. Descarga y borrado de librerías
+
+**Objetivo:** comprobar el uso de DNF para instalar el paquete `wget`, consultar su versión, eliminarlo y revisar el historial de comandos realizados.
+
+![Instalación y borrado de wget](img/Instalacion%20y%20borrado%20wget.png)
+
+En primer lugar se ejecutó `sudo dnf check-update` para comprobar si existían actualizaciones disponibles en los repositorios configurados antes de trabajar con el paquete. A continuación se utilizó `sudo dnf install wget -y`, que permite que DNF busque el paquete `wget`, resuelva sus dependencias e instale todo lo necesario; la opción `-y` acepta automáticamente la confirmación de la instalación.
+
+Después se escribió `wget --version` para comprobar que la instalación se había realizado correctamente y conocer la versión disponible del programa. Para desinstalar la biblioteca se ejecutó `sudo dnf remove wget -y`; este comando utiliza DNF para retirar el paquete `wget` y la opción `-y` confirma automáticamente el borrado. Por último se volvió a ejecutar `history`, con el que se muestra el historial de los cinco comandos utilizados en el terminal.
 
 ---
 
